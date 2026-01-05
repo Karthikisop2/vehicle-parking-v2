@@ -1,0 +1,8 @@
+flask
+flask-jwt-extended
+redis
+celery
+bcrypt
+python-dotenv
+flask-bootstrap
+flask_cors
